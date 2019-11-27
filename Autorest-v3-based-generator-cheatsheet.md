@@ -2,9 +2,15 @@
 
 python -m  autorest.code_generator code-model-v4-no-tags.yaml
 
-# Starting tests even if some files are not Python valid
+# Tests
 
-pytest  --continue-on-collection-errors
+Starting tests even if some files are not Python valid
+
+> pytest  --continue-on-collection-errors
+
+No traceback
+
+> pytest  --continue-on-collection-errors --tb=no
 
 # Using autorest
 
