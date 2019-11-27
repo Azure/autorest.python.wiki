@@ -2,6 +2,10 @@
 
 python -m  autorest.code_generator code-model-v4-no-tags.yaml
 
+# Starting tests even if some files are not Python valid
+
+pytest  --continue-on-collection-errors
+
 # Using autorest
 
 npm install -g "@autorest/autorest"
