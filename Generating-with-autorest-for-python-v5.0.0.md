@@ -13,4 +13,4 @@ It's actually as usual, expect the main cmd line must starts with "autorest-beta
 > `--use=https://github.com/Azure/autorest.python/releases/download/v5.0.0_20200116/autorest-python-5.0.0-20200116.tgz`
 
 Example:
-autorest-beta --use=https://github.com/Azure/autorest.python/releases/download/v5.0.0_20200116/autorest-python-5.0.0-20200116.tgz https://github.com/Azure/azure-sdk-for-python/blob/master/sdk/storage/azure-storage-blob/swagger/README.md
+autorest-beta --use=https://github.com/Azure/autorest.python/releases/download/v5.0.0_20200116/autorest-python-5.0.0-20200116.tgz https://raw.githubusercontent.com/Azure/azure-sdk-for-python/master/sdk/storage/azure-storage-blob/swagger/README.md
