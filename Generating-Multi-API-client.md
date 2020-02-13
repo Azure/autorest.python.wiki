@@ -1,7 +1,7 @@
 1. Clone the autorestv3 branch of the autorest.python repo. Have the root of autorest.python be on the same level as your azure-sdk-for-python clone
 2. Specify --multiapi in your autorest command and make sure to pass the path to your local autorest.python repo to the use flag. i.e. 
 ```
-autorest-beta <path to your readme> --use=. --multiapi (multiapi can be set in your readme as well)
+autorest-beta <path to your readme> --use=. --multiapi
 ```
 3. From the root of your autorest.python repo, call
 ```
