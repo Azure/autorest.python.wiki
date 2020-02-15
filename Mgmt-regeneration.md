@@ -10,7 +10,7 @@ autorest-beta ..\azure-rest-api-specs\specification\storage\resource-manager\rea
 
 ## Generate the multiapi mixin
 
-autorest-beta ..\azure-rest-api-specs\specification\storage\resource-manager\readme.md --use=. --python-sdks-folder=$SDK_FOLDER --multiapiscript --package-name=azure-mgmt-storage
+autorest-beta ..\azure-rest-api-specs\specification\storage\resource-manager\readme.md --use=. --python-sdks-folder=$SDK_FOLDER --python --multiapiscript
 
 
 ## Note from dev env
