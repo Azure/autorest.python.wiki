@@ -16,3 +16,9 @@ autorest-beta ..\azure-rest-api-specs\specification\storage\resource-manager\rea
 ## Note from dev env
 
 python -m autorest.multiapi --python-sdks-folder=$SDK_FOLDER azure-mgmt-storage
+
+# Synapse
+
+autorest-beta --use=. --python --python-mode-update --python-sdks-folder=..\azure-sdk-for-python\sdk\ https://raw.githubusercontent.com/Azure/azure-rest-api-specs/master/specification/synapse/data-plane/readme.md
+
+https://github.com/Azure/azure-rest-api-specs/tree/master/specification/synapse/data-plane
