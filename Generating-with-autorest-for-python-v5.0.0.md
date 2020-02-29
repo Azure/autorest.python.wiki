@@ -8,12 +8,14 @@ Python 3.6 is required to run this new autorest. You can install it using apt-ge
 
 # Generate
 
-It's actually as usual, expect the main cmd line must starts with "autorest-beta". You must pass `--use` to the tgz file. current one at time of this article is:
+Make sure to do an "autorest --reset" if you don't have a core v3 >= 3.0.6246
 
-> `--use=autorest/python@5.0.0-dev.20200227.1`
+You must pass `--use` to the tgz file. current one at time of this article is:
+
+> `--use=autorest/python@5.0.0-dev.20200228.1`
 
 Example:
-autorest-beta --use=autorest/python@5.0.0-dev.20200227.1 https://raw.githubusercontent.com/Azure/azure-sdk-for-python/master/sdk/storage/azure-storage-blob/swagger/README.md
+autorest-beta --use=autorest/python@5.0.0-dev.20200228.1 https://raw.githubusercontent.com/Azure/azure-sdk-for-python/master/sdk/storage/azure-storage-blob/swagger/README.md
 
 # Mgmt
 
