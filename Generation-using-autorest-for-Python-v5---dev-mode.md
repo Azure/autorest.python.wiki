@@ -37,4 +37,6 @@ For a complete mapping of swagger names to autorest test server swaggers, see th
 It's actually as usual. Be sure `--use` points to the folder where you cloned autorest, and that your venv is loaded.
 
 Example:
+```
 autorest ..\azure-rest-api-specs\specification\storage\resource-manager\readme.md --use=. --python-sdks-folder=$SDK_FOLDER --python --multiapi --python-mode=update --keep-version-file
+```
