@@ -8,7 +8,7 @@ Python 3.6 is required to run this new autorest. You can install it using apt-ge
 
 # Generate
 
-Make sure to do an "autorest --reset" if you don't have a core v3 >= 3.0.6246
+Make sure to do an "autorest --reset" if you don't have a core v3 >= 3.0.6258
 
 You must pass `--use` to the tgz file. current one at time of this article is:
 
