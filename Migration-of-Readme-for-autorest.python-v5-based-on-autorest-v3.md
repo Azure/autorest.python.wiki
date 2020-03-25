@@ -18,6 +18,7 @@ If your SDK is multi-api ready:
 ``` yaml $(multiapiscript)
 output-folder: $(python-sdks-folder)/storage/azure-mgmt-storage/azure/mgmt/storage/
 clear-output-folder: false
+keep-version-file: true
 perform-load: false
 ```
 
