@@ -12,10 +12,10 @@ Make sure to do an "autorest --reset" if you don't have a core v3 >= 3.0.6258
 
 You must pass `--use` to the tgz file. current one at time of this article is:
 
-> `--use=autorest/python@5.0.0-dev.20200314.1`
+> `--use=autorest/python@5.0.0-dev.20200326.1`
 
 Example:
-autorest --use=autorest/python@5.0.0-dev.20200314.1 https://raw.githubusercontent.com/Azure/azure-sdk-for-python/master/sdk/storage/azure-storage-blob/swagger/README.md
+autorest --use=autorest/python@5.0.0-dev.20200326.1 https://raw.githubusercontent.com/Azure/azure-sdk-for-python/master/sdk/storage/azure-storage-blob/swagger/README.md
 
 # Mgmt
 
