@@ -10,6 +10,8 @@ Python 3.6 is required to run this new autorest. You can install it using apt-ge
 
 Make sure to do an "autorest --reset" if you don't have a core v3 >= 3.0.6258
 
+You can find the latest release [here](https://github.com/Azure/autorest.python/releases).
+
 You must pass `--use` to the tgz file. current one at time of this article is:
 
 > `--use=@autorest/python@5.0.0-dev.20200326.1`
