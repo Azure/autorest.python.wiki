@@ -41,3 +41,4 @@ When autorest is started, it will block automatically when starting the JSON ser
 # Release
 
 https://dev.azure.com/azure-sdk/internal/_build?definitionId=1600
+npm release: https://dev.azure.com/azure-sdk/internal/_build?definitionId=1668&_a=summary
