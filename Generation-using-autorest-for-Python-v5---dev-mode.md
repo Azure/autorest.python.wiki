@@ -13,7 +13,7 @@ Python 3.6 is required to run this new autorest
 git clone --single-branch --branch autorestv3 https://github.com/Azure/autorest.python.git
 ```
 2. Go to the root of the installed autorest.python repo and run `npm install`. This should generate a virtual environment with name `venv` at the root, which is essential for generating tests and making code changes.
-All generation must be done with this venv load.
+All generation must be done with this venv loaded.
 
 ## Debugging
 See https://github.com/Azure/autorest.python/wiki/Autorest-v3-based-generator-cheatsheet#vscode-debug
