@@ -6,6 +6,8 @@ Python 3.6 is required to run this new autorest
 
 `npm install -g autorest`
 
+If you already have autorest, be sure to execute `autorest --reset` and at any sign of weird behavior to be sure it's not using anything that was pulled from before from npm.
+
 ## Clone, create a venv and install deps
 
 1. Clone the autorestv3 branch of autorest.python
