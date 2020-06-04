@@ -14,8 +14,8 @@ You can find the latest release [here](https://github.com/Azure/autorest.python/
 
 You must pass `--use` to the tgz file. current one at time of this article is:
 
-> `--use=@autorest/python@5.0.0-preview.7`
+> `--use=@autorest/python@5.1.0-preview.1`
 
 Example:
-autorest --use=@autorest/python@5.0.0-preview.7 https://raw.githubusercontent.com/Azure/azure-sdk-for-python/master/sdk/storage/azure-storage-blob/swagger/README.md
+autorest --use=@autorest/python@5.1.0-preview.1 https://raw.githubusercontent.com/Azure/azure-sdk-for-python/master/sdk/storage/azure-storage-blob/swagger/README.md
 
