@@ -1,6 +1,6 @@
 # Once: Requirement
 
-Python 3.6 is required to run this new autorest. You can install it using apt-get/yum on Linux, Homebrew on mac, or Windows Store or Python.org on Windows
+Python 3.6 or later is required to run this new autorest. You can install it using apt-get/yum on Linux, Homebrew on mac, or Windows Store or Python.org on Windows
 
 ## Install autorest v3
 
