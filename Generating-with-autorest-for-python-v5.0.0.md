@@ -14,5 +14,5 @@ You can find the latest release [here](https://github.com/Azure/autorest.python/
 
 
 Example:
-> `autorest --v3 --python https://raw.githubusercontent.com/Azure/azure-sdk-for-python/master/sdk/storage/azure-storage-blob/swagger/README.md`
+> `autorest --python https://raw.githubusercontent.com/Azure/azure-sdk-for-python/master/sdk/storage/azure-storage-blob/swagger/README.md`
 
