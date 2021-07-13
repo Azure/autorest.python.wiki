@@ -1,6 +1,9 @@
-# Generating Low-Level Clients
+# Generating **Provisional** Low-Level Clients
 
-## 1. Clone the repo
+DISCLAIMER: All of the flags mentioned here, and the code generated with these flags are marked as **provisional**,
+meaning they are subject to change.
+
+## 1. Make sure you have version 5.9.0+ of autorest.python
 
 You want to clone [this repo](https://github.com/Azure/autorest.python) and checkout branch `prepare_request`.
 
@@ -12,29 +15,29 @@ Set up your configuration file how you would normally. Then, you will add a sele
 
 ### Generate a Low Level Client
 
-Add the following flags to your config file:
+Add the following flag to your config file:
 
 ```yaml
 low-level-client: true
-vendor: true
 ```
 
 The flag `low-level-client` will make it so there is no convenience layer, no models, and only a client with the method `send_request`,
 and request builders that you can use to create requests to pass to `send_request`
 
-### OR: Generate a Normal AutoRest Client, With Some Modifications
+### OR: Generate a Current AutoRest Client, With Some Modifications
 
 If you don't want a bare-bones Low Level Client, but you do want your generated code to be less fancy than what AutoRest currently generates,
 you can pick and choose from the following flags to add to your config.
 
 | Flag | Description
 |------------------|-------------
-|`vendor`| This flag is needed if you want to add request builders to your client
-|`no-models`| Use if you don't want any models to be generated
-|`rest-layer` | Use to add request builders to your generated code. Make sure you include `vendor: true` in your config file as well
-|`no-operations` | Use this if you want to get rid of operations in the convenience layer
-|`only-path-parameters-positional` | Use this if you want to make all non-path parameters to your convience layer operations be kwargs
+|`show-models`| Whether you want a model layer or not. Defaults to `True` if generating current AutoRest, but forced to `False` if you pass in flag `--low-level-client`
+|`show-builders` | Whether you want to show the `rest` layer. Otherwise, `rest` layer will be generated as private. Defaults to `False` for current AutoRest, but forced to `True` if you pass in flag `--low-level-client`.
+|`show-operations` | Whether you want a convenience operations layer on top of the request builders, or not. Defaults to `True` for current AutoRest, but forced to `False` if you pass in flag `--low-level-client`.
+|`show-send-request` | Whether you want the `send_request` method on your client to be public or not. Defaults to `False` for current AutoRest, but forced to `True` if you pass in flag `--low-level-client`.
+|`only-path-and-body-parameters-positional` | Whether you want to make all non-path and non-body parameters in your methods keyword-only. Defaults to `False` for current AutoRest, but forced to `True` if you pass in flag `--low-level-client`.
+
 
 ## 3. Generate
 
-Generating should be exactly the same, you just need to pass `--use-{path to your local autorest.python clone}` on the command line.
+Generating should be exactly the same, just make sure your autorest.python version is `5.9.0+`. Additionally, make note the code you generate with these **provisional** flags is **provisional** as well, and that the generated code requires `azure-core` version `1.16.0`+ to run.
