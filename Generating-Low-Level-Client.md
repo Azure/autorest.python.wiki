@@ -24,8 +24,6 @@ low-level-client: true
 The flag `low-level-client` will make it so there is no convenience layer, no models, and only a client with the method `send_request`,
 and request builders that you can use to create requests to pass to `send_request`
 
-### OR: Generate a Current AutoRest Client, With Some Modifications
-
 If you don't want a bare-bones Low Level Client, but you do want your generated code to be less fancy than what AutoRest currently generates,
 you can pick and choose from the following flags to add to your config.
 
