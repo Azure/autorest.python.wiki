@@ -29,11 +29,11 @@ you can pick and choose from the following flags to add to your config.
 
 | Flag | Description
 |------------------|-------------
-|`show-models`| Whether you want a model layer or not. Defaults to `True` if generating current AutoRest, but forced to `False` if you pass in flag `--low-level-client`
-|`show-builders` | Whether you want to show the `rest` layer. Otherwise, `rest` layer will be generated as private. Defaults to `False` for current AutoRest, but forced to `True` if you pass in flag `--low-level-client`.
-|`show-operations` | Whether you want a convenience operations layer on top of the request builders, or not. Defaults to `True` for current AutoRest, but forced to `False` if you pass in flag `--low-level-client`.
-|`show-send-request` | Whether you want the `send_request` method on your client to be public or not. Defaults to `False` for current AutoRest, but forced to `True` if you pass in flag `--low-level-client`.
-|`only-path-and-body-parameters-positional` | Whether you want to make all non-path and non-body parameters in your methods keyword-only. Defaults to `False` for current AutoRest, but forced to `True` if you pass in flag `--low-level-client`.
+|`show-models`| Whether you want a model layer or not. Defaults to `True` for current AutoRest and `False` for low level clients
+|`show-builders` | Whether you want to show the `rest` layer. Otherwise, `rest` layer will be generated as private. Defaults to `False` for current AutoRest and `True` for low level clients
+|`show-operations` | Whether you want a convenience operations layer on top of the request builders, or not. Defaults to `True` for current AutoRest and `False` for low level clients
+|`show-send-request` | Whether you want the `send_request` method on your client to be public or not. Defaults to `False` for current AutoRest and `True` for low level clients
+|`only-path-and-body-parameters-positional` | Whether you want to make all non-path and non-body parameters in your methods keyword-only. Defaults to `False` for current AutoRest and `True` for low level clients
 
 
 ## 3. Generate
