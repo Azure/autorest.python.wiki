@@ -68,7 +68,7 @@ async tests reside in `AcceptanceTests/asynctests`
 
 ### Running your Tests
 
-1. Create a new and activate a virtual environment inside every test folder. For example, create virtual environment `vanilla_legacy_test_venv` in [`test/vanilla/legacy`][vanilla_legacy_folder]. **Note: Do not use the root `venv` as your test virtual environment, you should be creating a new virtual environment for every test folder. Each virtual environment should only have the requirements for testing.**
+1. Create a new and activate a virtual environment inside every test folder. For example, create virtual environment `vanilla_legacy_test_venv` in [`test/vanilla/legacy`][vanilla_legacy_folder]. **Note: Do not use the root `venv` as your test virtual environment**. You should be creating a new virtual environment for every test folder. Each virtual environment should only have the requirements for testing.
 2. `pip install -r requirements.txt` to get all of the specific requirements for that test folder
 3. Run with [`pytest`][pytest]
 4. You can also debug with your editor of choice. Just make sure your python interpreter is the virtual environment you created in step 1
