@@ -34,8 +34,6 @@ VScode launch configuration
     }
 ```
 
-Then, set the env variable "AUTOREST_PYTHON_ATTACH_VSCODE_DEBUG" to any string (content doesn't matter)
-
 When autorest is started, it will block automatically when starting the JSON server, waiting for attach from VScode
 
 # Release
