@@ -37,9 +37,6 @@ You have a couple options when generating code. We use the [`invoke`](https://gi
 | `inv regenerate` | Regenerates all test swaggers with both our legacy (current published) generator and our low level generator. | All of the `Expected/AcceptanceTests` folders in the test folder. For example: Vanilla low level generates in [`test/vanilla/llc/Expected/AcceptanceTests`][vanilla_llc_generated]
 | `inv regenerate-legacy`   | Regenerate all of the test swaggers with our legacy (current published) generator. | [`test/azure/legacy/Expected/AcceptanceTests`][azure_legacy_generated], [`test/vanilla/legacy/Expected/AcceptanceTests`][vanilla_legacy_generated] and [`test/multiapi/Expected/AcceptanceTests`][multiapi_generated]
 | `inv regenerate-llc`   | Regenerate all of the test swaggers with our LLC generation |  [`test/azure/llc/Expected/AcceptanceTests`][azure_llc_generated], [`test/vanilla/llc/Expected/AcceptanceTests`][vanilla_llc_generated]
-| `inv regenerate-vanilla`   | Regenerate all [vanilla swaggers][vanilla_swaggers]. You can also add `-legacy` or `-llc` to the command to only generate with a specific generator | [`test/vanilla/legacy/Expected/AcceptanceTests`][vanilla_legacy_generated] and [`test/vanilla/llc/ExpectedAcceptanceTests`][vanilla_llc_generated].
-| `inv regenerate-azure`   | Regenerate all [azure swaggers][azure_swaggers]. You can also add `-legacy` or `-llc` to the command to only generate with a specific generator | [`test/azure/legacy/Expected/AcceptanceTests`][azure_legacy_generated] and [`test/azure/llc/ExpectedAcceptanceTests`][azure_llc_generated]
-| `inv regenerate-azure-arm`   | Regenerate all [azure-arm swaggers][azure_arm_swaggers]. You can also add `-legacy` or `-llc` to the command to only generate with a specific generator |  [`test/azure/legacy/Expected/AcceptanceTests`][azure_legacy_generated] and [`test/azure/llc/ExpectedAcceptanceTests`][azure_llc_generated]
 
 ### Debugging Generation
 
