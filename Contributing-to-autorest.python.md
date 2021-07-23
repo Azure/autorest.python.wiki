@@ -24,7 +24,7 @@ to write and generate code in the repo code.
 1. Make sure the `venv` virtual environment is activated
 2. Create your own feature branch from the default `autorestv3` branch and put all of your code in here.
 3. There are 6 submodules in the autorest folder. However, you are almost guaranteed to be writing code in the [`codegen`][codegen] submodule. This handles all of the code
-that generates an SDK. There is a small chance you may be also writing code in the [`multiapi`] submodule, which handles the multiapiscript we run to generate
+that generates an SDK. There is a small chance you may be also writing code in the [`multiapi`][multiapi] submodule, which handles the multiapiscript we run to generate
 a MultiApi SDK.
 4. Make sure all of the new files you add have the [Microsoft MIT license header][license_header]
 
