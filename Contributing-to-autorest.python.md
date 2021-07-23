@@ -47,7 +47,7 @@ These flags can also be added to your command for debugging and more specialized
 | Flag      | Output                     |
 | ----------- | ------------------------------- |
 | `--swagger-name={}` | Regenerate only a specific swagger. For example, if you only want to generate the `BodyComplex` swagger, include `--swagger-name=BodyComplex` to your command line |
-| `--debug` | Debug your generation. **If debugging in `VSCode`**, add [this][[generation_debug_configuration]] to your launch configuration first|
+| `--debug` | Debug your generation. **If debugging in `VSCode`**, add [this][generation_debug_configuration] to your launch configuration first|
 
 ## Testing your generated code
 
