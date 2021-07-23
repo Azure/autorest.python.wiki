@@ -57,6 +57,7 @@ You can find all of our tests of the generated code in folders that start with `
 | Azure Legacy | [`test/azure/legacy/AcceptanceTests`][azure_legacy_tests] |
 | Azure Low Level | [`test/azure/llc/AcceptanceTests`][azure_llc_tests] |
 | Multiapi | [`test/multiapi/AcceptanceTests`][multiapi_tests] |
+| Unittests | [`test/unittests`][unittests]
 
 ### Writing your Tests
 
@@ -110,3 +111,4 @@ And on a final note, thank you so much again for your contribution! It really me
 [changelog]: https://github.com/Azure/autorest.python/blob/autorestv3/ChangeLog.md
 [min_version_table]: https://github.com/Azure/autorest.python/blob/autorestv3/ChangeLog.md#2021-xx-xx---590
 [min_deps_client]: https://github.com/Azure/autorest.python/blob/autorestv3/docs/client/initializing.md#minimum-dependencies-of-your-client
+[unittests]: https://github.com/Azure/autorest.python/tree/autorestv3/test/unittests
