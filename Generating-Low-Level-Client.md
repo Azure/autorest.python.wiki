@@ -29,7 +29,7 @@ you can pick and choose from the following flags to add to your config.
 
 | Flag | Description
 |------------------|-------------
-|`show-models`| Whether you want a model layer or not. Defaults to `True` for current AutoRest and `False` for low level clients
+|`show-models=msrest||False`| Whether you want a model layer or not. Defaults to `msrest` for current AutoRest and `False` for low level clients
 |`builders-visibility=public|private|embedded` | How visible you want your request builders to be. With `public`, you get a public `rest` layer with your request builders. With `private`, you still get a separate layer with your request builders, but it is hidden. Finally, with `embedded`, you get the builders embedded in your operations files. Defaults to `embedded` for current AutoRest and `public` for low level clients.
 |`show-operations` | Whether you want a convenience operations layer on top of the request builders, or not. Defaults to `True` for current AutoRest and `False` for low level clients
 |`show-send-request` | Whether you want the `send_request` method on your client to be public or not. Defaults to `False` for current AutoRest and `True` for low level clients
