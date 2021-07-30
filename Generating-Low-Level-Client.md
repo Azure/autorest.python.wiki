@@ -5,7 +5,7 @@ meaning they are subject to change.
 
 ## 1. Make sure you have version 5.9.0+ of autorest.python
 
-You want to clone [this repo](https://github.com/Azure/autorest.python) and checkout branch `prepare_request`.
+You want to clone [this repo](https://github.com/Azure/autorest.python).
 
 ## 2. Set Up Your Configuration File
 
