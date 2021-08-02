@@ -5,8 +5,6 @@ meaning they are subject to change.
 
 ## 1. Make sure you have version 5.9.0+ of autorest.python
 
-You want to clone [this repo](https://github.com/Azure/autorest.python).
-
 ## 2. Set Up Your Configuration File
 
 Set up your configuration file how you would normally. Then, you will add a selection of the following files, based off of the type of client you want.
