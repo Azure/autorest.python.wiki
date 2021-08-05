@@ -25,7 +25,7 @@ and request builders that you can use to create requests to pass to `send_reques
 If you don't want a bare-bones Low Level Client, but you do want your generated code to be less fancy than what AutoRest currently generates,
 you can pick and choose from the following flags to add to your config.
 
-| Flag | Description
+| Flag | Description |
 |------------------|------------|
 |`—-models-mode=msrest|False`| Whether you want a model layer or not. Defaults to `msrest` for current AutoRest and `False` for low level clients |
 |`--builders-visibility=public|hidden|embedded` | How visible you want your request builders to be. With `public`, you get a public `rest` layer with your request builders. With `private`, you still get a separate layer with your request builders, but it is hidden. Finally, with `embedded`, you get the builders embedded in your operations files. Defaults to `embedded` for current AutoRest and `public` for low level clients.|
