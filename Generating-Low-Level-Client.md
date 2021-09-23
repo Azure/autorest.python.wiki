@@ -7,7 +7,7 @@ If you don't have autorest, [install autorest](https://github.com/Azure/autorest
 LLC generation in Python is called "version tolerant generation". Simple usage is as follow:
 
 ```bash
-autorest --input-file=myswagger.json --python --version-tolerant
+autorest --python --version-tolerant --input-file=myswagger.json 
 ```
 
 ## Advanced generation and available flags
