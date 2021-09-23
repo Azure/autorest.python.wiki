@@ -2,7 +2,7 @@
 
 ## Quickstart
 
-If you don't have autorest, [install autorest](https://github.com/Azure/autorest/blob/main/docs/install/readme.md) first. If you have autorest already, we suggest you reset the installed plugin with `autorest --reset` first.
+If you don't have autorest, [install autorest](https://github.com/Azure/autorest/blob/main/docs/install/readme.md) first. If you have autorest already, we suggest you reset the installed plugins with `autorest --reset` first.
 
 LLC generation is called in Python "version tolerant generation". Simple usage is as follow:
 
