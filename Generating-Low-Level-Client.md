@@ -1,8 +1,8 @@
 # Generating **Provisional** Version Tolerant and Low Level Clients
 
-```bash
-autorest README.md --python --version-tolerant
-```
+**```bash**
+**autorest --input-file=myswagger.json --python --version-tolerant**
+**```**
 
 DISCLAIMER: All of the flags mentioned here, and the code generated with these flags are marked as **provisional**,
 meaning they are subject to change.
