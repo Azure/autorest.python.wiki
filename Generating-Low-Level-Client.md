@@ -52,4 +52,4 @@ These provisional flags offer more granularity then using either of the flags ab
 
 ## 3. Generate
 
-Generating should be exactly the same, just make sure your autorest.python version is `5.9.0+`. Additionally, make note the code you generate with these **provisional** flags is **provisional** as well, and that the generated code requires `azure-core` version `1.17.0`+ to run.
+Generating should be exactly the same, just make sure your autorest.python version is `5.9.0+`. Additionally, make note the code you generate with these **provisional** flags is **provisional** as well, and that the generated code requires `azure-core` version `1.18.0`+ to run.
