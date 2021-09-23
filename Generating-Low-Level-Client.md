@@ -1,17 +1,25 @@
-# Generating **Provisional** Version Tolerant and Low Level Clients
+# Generating Version Tolerant and Low Level Clients
 
 ## Quickstart
+
+If you don't have autorest, [install autorest](https://github.com/Azure/autorest/blob/main/docs/install/readme.md) first. If you have autorest already, we suggest you reset the installed plugin with `autorest --reset` first.
+
+LLC generation is called in Python "version tolerant generation". Simple usage is as follow:
+
 ```bash
 autorest --input-file=myswagger.json --python --version-tolerant
 ```
 
 ## Description
-DISCLAIMER: All of the flags mentioned here, and the code generated with these flags are marked as **provisional**,
-meaning they are subject to change.
 
 ### 1. Make sure you have version 5.9.0+ of autorest.python
 
+You can check this with `autorest --list-installed`. If the version if not the right one, call `autorest --reset` to force an update.
+
 ### 2. Set Up Your Configuration File
+
+DISCLAIMER: All of the flags mentioned here, and the code generated with these flags are marked as **provisional**,
+meaning they are subject to change.
 
 Set up your configuration file how you would normally. Then, you will add a selection of the following files, based off of the type of client you want.
 
