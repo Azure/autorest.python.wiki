@@ -10,7 +10,7 @@ LLC generation in Python is called "version tolerant generation". Simple usage i
 autorest --input-file=myswagger.json --python --version-tolerant
 ```
 
-## Description
+## Advanced generation and available flags
 
 ### 1. Make sure you have version 5.9.0+ of autorest.python
 
