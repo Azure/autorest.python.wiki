@@ -35,8 +35,9 @@ You have a couple options when generating code. We use the [`invoke`](https://gi
 | Command      | Output Description                    |  Output Folder
 | ----------- | ------------------------------- | -------------------------------
 | `inv regenerate` | Regenerates all test swaggers with both our legacy (current published) generator and our low level generator. | All of the `Expected/AcceptanceTests` folders in the test folder. For example: Vanilla low level generates in [`test/vanilla/llc/Expected/AcceptanceTests`][vanilla_llc_generated]
-| `inv regenerate-legacy`   | Regenerate all of the test swaggers with our legacy (current published) generator. | [`test/azure/legacy/Expected/AcceptanceTests`][azure_legacy_generated], [`test/vanilla/legacy/Expected/AcceptanceTests`][vanilla_legacy_generated] and [`test/multiapi/Expected/AcceptanceTests`][multiapi_generated]
-| `inv regenerate-llc`   | Regenerate all of the test swaggers with our LLC generation |  [`test/azure/llc/Expected/AcceptanceTests`][azure_llc_generated], [`test/vanilla/llc/Expected/AcceptanceTests`][vanilla_llc_generated]
+| `inv regenerate --version-tolerant`   | Regenerate all of the test swaggers with our version tolerant generator. | [`test/azure/version-tolerant/Expected/AcceptanceTests`][azure_version_tolerant_generated] etc
+| `inv regenerate --legacy`   | Regenerate all of the test swaggers with our legacy (current published) generator. | [`test/azure/legacy/Expected/AcceptanceTests`][azure_legacy_generated], [`test/vanilla/legacy/Expected/AcceptanceTests`][vanilla_legacy_generated] and [`test/multiapi/Expected/AcceptanceTests`][multiapi_generated]
+| `inv regenerate --llc`   | Regenerate all of the test swaggers with our LLC generation |  [`test/azure/llc/Expected/AcceptanceTests`][azure_llc_generated], [`test/vanilla/llc/Expected/AcceptanceTests`][vanilla_llc_generated]
 
 ### Debugging Generation
 
@@ -98,6 +99,7 @@ And on a final note, thank you so much again for your contribution! It really me
 [vanilla_legacy_generated]: https://github.com/Azure/autorest.python/tree/autorestv3/test/vanilla/legacy/Expected/AcceptanceTests
 [azure_llc_generated]: https://github.com/Azure/autorest.python/tree/autorestv3/test/azure/low-level/Expected/AcceptanceTests
 [azure_legacy_generated]: https://github.com/Azure/autorest.python/tree/autorestv3/test/azure/legacy/Expected/AcceptanceTests
+[azure_version_tolerant_generated]: https://github.com/Azure/autorest.python/tree/autorestv3/test/azure/version-tolerant/Expected/AcceptanceTests
 [multiapi_generated]: https://github.com/Azure/autorest.python/tree/autorestv3/test/multiapi/Expected/AcceptanceTests
 [license_header]: https://github.com/Azure/autorest.python/blob/autorestv3/autorest/codegen/models/__init__.py#L1
 [vanilla_legacy_tests]: https://github.com/Azure/autorest.python/tree/autorestv3/test/vanilla/legacy/AcceptanceTests
