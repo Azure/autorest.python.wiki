@@ -10,4 +10,13 @@ There is built-in cmd `inv regenerate`(for more info, see [regenerate](https://g
 # Test generated code
 There are details [doc](https://github.com/Azure/autorest.python/wiki/Contributing-to-autorest.python#testing-your-generated-code) to introduce how to test the code. Here will give more details about how it works.
 
-When run `pytest` under related test folder, the `autorst.testserver`(for more info, see [autorest.testserver](https://github.com/Azure/autorest.testserver/wiki/Testserver-101)) will be  
+When run `pytest` under related test folder, the test framework will start `autorest.testserver`(for more info, see [autorest.testserver](https://github.com/Azure/autorest.testserver/wiki/Testserver-101)) process automatically. The process will interact with testcase and record result in `xxx-report.json`.
+
+```
+def testserver():
+    """Start the Autorest testserver."""
+    server = start_server_process()
+    yield
+    terminate_server_process(server)
+```
+[CI](https://github.com/Azure/autorest.python/blob/autorestv3/eng/pipelines/ci.yml) will run all the test and [save the result in storage account](https://github.com/Azure/autorest.python/blob/623ea0254b57aa1b8893f245299b214ce4cb57a9/eng/pipelines/ci.yml#L229-L233). Here is the coverage calculated with those result data: http://azure.github.io/autorest/dashboard.html
