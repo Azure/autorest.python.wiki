@@ -23,3 +23,9 @@ pnpm build
 cadl compile {your-cadl-files}/.  --emit=@azure-tools/cadl-python
 ```
 The generated SDK code will be in `cadl-output`
+
+# How to debug `cadl-python` with VS code
+copy following configuration in `launch.json`:
+```
+
+```
