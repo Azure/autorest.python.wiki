@@ -42,7 +42,7 @@ copy following configuration in `launch.json`:
             "runtimeArgs": ["compile", ".", "--emit", "@azure-tools/cadl-python"],
             "runtimeExecutable": "cadl",
             "skipFiles": ["<node_internals>/**"],
-            "type": "pwa-node",
+            "type": "node",
             "outFiles": [
               "${workspaceFolder}/packages/*/dist/**/*.js",
               "${workspaceFolder}/packages/*/dist-dev/**/*.js",
